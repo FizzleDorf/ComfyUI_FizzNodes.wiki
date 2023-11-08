@@ -1,0 +1,1 @@
+Welcome to the ComfyUI_FizzNodes wiki, I plan on moving node instructions here for a more organized approach to learning their functions. It's going to take some time to move stuff around but this should be much better than scrolling through a long README.
