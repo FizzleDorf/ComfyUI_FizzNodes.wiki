@@ -11,7 +11,7 @@ An example setup that includes prepended text and two prompt weight variables wo
 
 -----
 
-## Schedule Nodes
+## Nodes
 
 Example | Description
 ----- | -----
