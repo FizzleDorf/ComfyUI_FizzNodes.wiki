@@ -1,4 +1,4 @@
-Welcome to the ComfyUI_FizzNodes wiki, I plan on moving node instructions here for a more organized approach to learning their functions. It's going to take some time to move stuff around but this should be much better than scrolling through a long README.
+Welcome to the ComfyUI_FizzNodes wiki. Here you can read about the functions of this repo's nodes and resources to help with experimentation and production of your projects. You can use the side bar to navigate through the documentation.
 
 ## Important!
 
