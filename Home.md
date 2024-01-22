@@ -1,5 +1,21 @@
 Welcome to the ComfyUI_FizzNodes wiki. Here you can read about the functions of this repo's nodes and resources to help with experimentation and production of your projects. You can use the side bar to navigate through the documentation.
 
+## Installation
+
+For the easiest install experience, install the [Comfyui Manager](https://github.com/ltdrdata/ComfyUI-Manager) and use that to automate the installation process.
+Otherwise, to manually install, simply clone the repo into the custom_nodes directory with this command:
+```
+git clone https://github.com/FizzleDorf/ComfyUI_FizzNodes.git
+```
+and install the requirements using:
+```
+.\python_embed\python.exe -s -m pip install -r requirements.txt
+```
+If you are using a venv, make sure you have it activated before installation and use:
+```
+pip install -r requirements.txt
+```
+
 ## Important!
 
 Instructions | Example
